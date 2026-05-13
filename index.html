@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>A Special Message For You 💌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========== LOGIN PAGE ========== -->
+    <div id="login-page" class="page">
+        <div class="overlay"></div>
+        <div class="login-container">
+            <div class="lock-icon">💌</div>
+            <h1>A Secret Awaits You</h1>
+            <p class="subtitle">Enter the password to unlock • Song: 2nd</p>
+            <input type="password" id="password" placeholder="Enter password..." autocomplete="off">
+            <button id="login-btn">Open ✨</button>
+            <p id="error-msg" class="error-msg">❌ Wrong password. Try again.</p>
+        </div>
+    </div>
+
+    <!-- ========== MAIN PAGE ========== -->
+    <div id="main-page" class="page hidden">
+        <div class="overlay overlay-main"></div>
+        <div class="hearts-container" id="hearts-container"></div>
+        <div class="confession-container">
+            <div id="confession-text" class="confession-title"></div>
+            <div class="divider" id="divider"></div>
+            <div class="message-box" id="message-box">
+                <div class="click-prompt" id="click-prompt">
+                    <span class="tap-icon">💌</span>
+                    <span>Click on this</span>
+                    <span class="tap-icon">💌</span>
+                </div>
+                <div class="inner-message" id="inner-message">
+                    
+        <p>It’s been one year since I saw you for the first time — 24.02.25, 10:47 PM… a Monday I can never forget.</p>
+        <p>Shayad tumhare liye woh bas ek normal day tha,<br>but for me, it became a memory that never faded.</p>
+        <p>I never had the courage to tell you what I truly felt,<br>aur ab mere paas sirf silent thoughts aur unspoken feelings reh gaye hain.</p>
+        <p>Whenever I spent time chatting with you,<br>it always made me feel happy from inside.<br>Aur jab bhi tum meri posts like karte the,<br>that feeling was honestly so special for me.</p>
+        <p>Some conversations become memories,<br>and some people unknowingly become a beautiful part of your heart.</p>
+        <p>Maybe hum kabhi ek dusre ke liye meant nahi the,<br>maybe destiny had different plans for us,<br>but one thing was always true —<br>what I felt for you was real.</p>
+        <p>It’s strange how one small moment can hold an entire year of emotions.</p>
+        <p>Jis din maine tumhe pehli baar dekha tha,<br>us din mera heart unknowingly tumhe choose kar chuka tha.</p>
+        <p>Every little thing still reminds me of you,<br>and every memory still feels alive… just like that night.</p>
+        <p>Aur aaj bhi tumhara naam mere face par smile le aata hai,<br>jaise pehli baar tumse baat karke aaya tha. ❤️</p>
+        <p>I don’t know what destiny has written for us…<br>but I know this:</p>
+        <p>Loving you silently has been the most constant part of your days. 💖</p>
+        <p>Aur aaj finally tumse ek baat poochna chahti hu…</p>
+        <p>Can you be my first and last love…<br>meri aakhri saans tak? ❤️</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== AUDIO ========== -->
+    <audio id="background-music" loop preload="auto">
+        <source src="2nd.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
